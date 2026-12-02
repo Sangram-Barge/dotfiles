@@ -1,0 +1,16 @@
+Inside the explorer
+
+j / k move up and down.
+Enter opens a file, or expands or collapses a folder.
+v opens the file in a vertical split, o in a horizontal split, and t in a new tab.
+- goes up a directory.
+% creates a new file, d creates a directory, D deletes, and R renames.
+Ctrl-l moves from the explorer back to your code window, and Ctrl-h moves back to the explorer.
+Space e again closes it.
+
+Navigating without the tree
+
+Find a file by name: Space f, then type part of the name and press Tab to autocomplete. The ** path setting makes it search recursively, for example :find UserSer<Tab>.
+Search text across the project: Space /. It uses rg (ripgrep) if you have it and plain grep otherwise. Then use ]q and [q to jump between results, or :copen to see the list.
+Switch between open files: Space b lists buffers, and you type the number and press Enter. Tab and Shift-Tab cycle through them.
+Jump within a file: Ctrl-d and Ctrl-u for half-pages, gg and G for top and bottom, :42 for line 42, and Ctrl-o / Ctrl-i to jump back and forward through your position history.
